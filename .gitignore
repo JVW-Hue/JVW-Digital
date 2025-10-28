@@ -1,0 +1,12 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore editor files
+*.swp
+*.swo
+*~
+
+# Ignore PHP file (not needed for GitHub Pages)
+send-email.php

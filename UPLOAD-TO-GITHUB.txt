@@ -1,0 +1,60 @@
+HOW TO UPLOAD JVW DIGITAL TO GITHUB
+=====================================
+
+OPTION 1: DRAG & DROP (EASIEST - NO COMMANDS NEEDED)
+-----------------------------------------------------
+1. Go to https://github.com and login
+2. Click the + icon (top right) → New repository
+3. Name: JVW-Digital
+4. Make it Public
+5. Click "Create repository"
+6. Click "uploading an existing file"
+7. Drag ALL files from this folder into browser
+8. Click "Commit changes"
+9. Go to Settings → Pages
+10. Select "main" branch → Save
+11. Wait 2 minutes - your site is live!
+
+Your website will be at:
+https://YOUR-GITHUB-USERNAME.github.io/JVW-Digital/
+
+
+OPTION 2: USING GIT COMMANDS (If you have Git installed)
+---------------------------------------------------------
+Open Command Prompt in this folder and run:
+
+git init
+git add .
+git commit -m "Initial commit - JVW Digital website"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/JVW-Digital.git
+git push -u origin main
+
+Then enable GitHub Pages:
+1. Go to repository Settings → Pages
+2. Select "main" branch → Save
+
+
+IMPORTANT: ACTIVATE CONTACT FORM
+---------------------------------
+After your site is live:
+1. Visit your website
+2. Fill out the contact form yourself
+3. Submit it
+4. Check jvwcompany115@gmail.com
+5. Click the confirmation link from FormSubmit
+6. Done! All future messages will come automatically
+
+
+IPHONE NOTIFICATIONS
+--------------------
+1. Open Gmail app on iPhone
+2. Settings → Notifications
+3. Turn ON for jvwcompany115@gmail.com
+4. You'll get instant push notifications!
+
+
+NEED HELP?
+----------
+Watch this 2-minute video: https://www.youtube.com/watch?v=QyFcl_Fba-k
+(How to upload website to GitHub Pages)
